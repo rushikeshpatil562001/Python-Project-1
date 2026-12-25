@@ -1,0 +1,21 @@
+print('Welcome to the interactive Personal Data Collector')
+Name = input('please enter your name')
+Age = int(input('enter your age'))
+Height = float(input('please enter your height in meters'))
+Favourite_Number = int(input('please enter your favourite number'))
+print('Thank You here is the information we collected')
+print('Name: Rushikesh', type(Name),id(Name))
+print('Age : 25',type(Age),id(Age))
+print('Height : 1.68',type(Height),id(Height))
+print('Favourite Number: 7',type(Favourite_Number),id(Favourite_Number))
+print()
+print()
+# Arithmetic Opertors
+A = 20
+B = 10
+print(A+B)
+print(A-B)
+print(A*B)
+print(A/B)
+print()
+print('Thank You For using the personal Data Collector. Goodbye')
