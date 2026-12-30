@@ -38,14 +38,6 @@ Data Type
 
 Meaning
 
-Example
-Data Type         Meaning           Example
-str               Text data          "Rushikesh"
-int               Whole numbers       100
-float             Decimal numbers     25.5
-bool              True or False       True
-
-
 Example:
 
 name = "Rushikesh"
@@ -89,46 +81,6 @@ Operators
 Operators are symbols used to perform different operations on data.
 
 Operator Type
-
-Example
-
-Result
-
-Arithmetic
-
-10 + 5
-
-15
-
-Comparison
-
-10 > 5
-
-True
-
-Assignment
-
-x = 10
-
-10
-
-Multiplication
-
-10 * 5
-
-50
-
-Division
-
-10 / 2
-
-5.0
-
-Modulus
-
-10 % 3
-
-1
 
 Example:
 
