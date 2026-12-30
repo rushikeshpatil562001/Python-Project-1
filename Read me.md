@@ -39,31 +39,11 @@ Data Type
 Meaning
 
 Example
-
-str
-
-Text data
-
-"Rushikesh"
-
-int
-
-Whole numbers
-
-100
-
-float
-
-Decimal numbers
-
-25.5
-
-bool
-
-True or False
-
-True
-
+Data Type         Meaning           Example
+str               Text data          "Rushikesh"
+int               Whole numbers       100
+float             Decimal numbers     25.5
+bool              True or False       True
 
 
 Example:
